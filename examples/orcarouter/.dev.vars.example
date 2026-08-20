@@ -1,0 +1,3 @@
+# The gateway key stays in the worker; only a placeholder is forwarded into
+# the container. Grab a key from https://www.orcarouter.ai (starts with sk-orca-).
+ORCAROUTER_API_KEY=
